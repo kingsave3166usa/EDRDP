@@ -103,7 +103,7 @@ jobs:
           Write-Host "`n=== RDP ACCESS ==="
           Write-Host "Address: $env:TAILSCALE_IP"
           Write-Host "Username: RDP"
-          Write-Host "Password: 123456"
+          Write-Host "Password: Str0ngP@ssw0rd2026!"
           Write-Host "==================`n"
           
           # Keep runner active indefinitely (or until manually cancelled)
